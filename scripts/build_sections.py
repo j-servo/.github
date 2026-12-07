@@ -241,7 +241,7 @@ def hero(t):
               (".ign{stroke-opacity:0;animation:ign 5s ease-in-out infinite}"
               "@keyframes ign{0%,100%{stroke-opacity:0}6%,16%{stroke-opacity:.95}30%{stroke-opacity:0}}"),
               (".w{opacity:0;animation:w 15s ease-in-out infinite}.w0{opacity:1}"
-              "@keyframes w{0%,17%{opacity:1;transform:none}19.5%,97.5%{opacity:0;transform:translateY(-8px)}"
+              "@keyframes w{0%,13%{opacity:1;transform:none}15.5%,98.5%{opacity:0;transform:translateY(-8px)}"
               "100%{opacity:1;transform:none}}")]
     W, H = d.w, d.h
     d.add(f'<rect width="{W}" height="{H}" rx="24" fill="{t["ground"]}"/>',

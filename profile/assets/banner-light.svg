@@ -4,7 +4,7 @@
 .hl{stroke-opacity:0;animation:hl 10s ease-in-out infinite}@keyframes hl{0%,14%,100%{stroke-opacity:0}6%{stroke-opacity:.7}}
 .pulse{stroke-dasharray:46 900;stroke-dashoffset:46;animation:pulse 5s cubic-bezier(.45,0,.55,1) infinite}@keyframes pulse{0%{stroke-dashoffset:46}70%,100%{stroke-dashoffset:-560}}
 .ign{stroke-opacity:0;animation:ign 5s ease-in-out infinite}@keyframes ign{0%,100%{stroke-opacity:0}6%,16%{stroke-opacity:.95}30%{stroke-opacity:0}}
-.w{opacity:0;animation:w 15s ease-in-out infinite}.w0{opacity:1}@keyframes w{0%,17%{opacity:1;transform:none}19.5%,97.5%{opacity:0;transform:translateY(-8px)}100%{opacity:1;transform:none}}
+.w{opacity:0;animation:w 15s ease-in-out infinite}.w0{opacity:1}@keyframes w{0%,13%{opacity:1;transform:none}15.5%,98.5%{opacity:0;transform:translateY(-8px)}100%{opacity:1;transform:none}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}
 </style>
 <defs><linearGradient id="cf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFAFD"/><stop offset="1" stop-color="#F3F0F7"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1A2130" stroke-opacity=".05"/></pattern><filter id="glow" x="-20%" y="-80%" width="140%" height="260%"><feDropShadow dx="0" dy="2" stdDeviation="7" flood-color="#804199" flood-opacity=".45"/></filter><linearGradient id="gm" x1="0" x2="1"><stop offset=".25" stop-color="#fff" stop-opacity=".25"/><stop offset=".7" stop-color="#fff"/></linearGradient><mask id="gmask"><rect width="1280" height="440" fill="url(#gm)"/></mask></defs>
