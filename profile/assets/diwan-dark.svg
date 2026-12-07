@@ -47,7 +47,7 @@
 
 <!-- text -->
 <rect class="t" x="80" y="58" width="36" height="3" fill="#E0B158"/>
-<text class="t" style="animation-delay:.05s" x="80" y="92" font-size="14" font-weight="600" letter-spacing="3" fill="#E0B158">OPEN SOURCE  ·  BY J. SERVO</text>
+<text class="t" style="animation-delay:.05s" x="80" y="92" font-size="14" font-weight="600" letter-spacing="3" fill="#E0B158">SHOWCASE  ·  BY J. SERVO</text>
 <text class="t" style="animation-delay:.15s" x="78" y="164" font-size="68" font-weight="700" letter-spacing="1" fill="#FFFFFF">Diwan</text>
 <text class="t" style="animation-delay:.25s" x="300" y="160" font-size="40" font-weight="600" fill="#E0B158" fill-opacity=".9" font-family="'Segoe UI', 'Geeza Pro', 'Noto Naskh Arabic', Tahoma, sans-serif">ديوان</text>
 <text class="t" style="animation-delay:.35s" x="80" y="204" font-size="24" font-weight="500" fill="#F3E9D2">Houses of knowledge for your AI agents</text>
